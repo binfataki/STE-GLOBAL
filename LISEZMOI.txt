@@ -1,0 +1,15 @@
+SITE VITRINE — STE GLOBAL BUSINESS
+
+Contenu
+- index.html  : le site (à ne pas renommer)
+- config.js   : e-mail et numéro WhatsApp (le seul fichier à modifier pour les contacts)
+- assets/     : logo et images WebP
+
+Hébergement sur GitHub Pages
+1. Créez un dépôt GitHub et envoyez-y tout le contenu de ce dossier (index.html à la racine).
+2. Dépôt > Settings > Pages > Source : "Deploy from a branch", branche main, dossier /(root).
+3. Le site est en ligne après une minute environ.
+
+Modifier les contacts
+Dans GitHub, ouvrez config.js, cliquez sur le crayon, changez "email" ou "whatsapp"
+(format international sans + ni espaces, ex. 243977849144), puis "Commit changes".
